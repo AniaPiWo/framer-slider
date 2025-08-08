@@ -25,7 +25,8 @@
   .infoSection {
     display: flex;
     flex-direction: column;
-    justify-content: center;
+    justify-content: flex-end;
+    margin-bottom: 2rem;
     gap: 2rem;
     padding: 3.5rem 0;
     order: 2;
@@ -38,11 +39,10 @@
   }
 
   .contentWrapper {
-    margin-bottom: 1.25rem;
     text-align: center;
     display: flex;
     flex-direction: column;
-    justify-content: center;
+    justify-content: flex-end;
     gap: 2rem;
 
     @media (min-width: 768px) {
